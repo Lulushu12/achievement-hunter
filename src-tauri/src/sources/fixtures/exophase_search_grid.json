@@ -1,0 +1,199 @@
+{
+ "success": true,
+ "games": {
+  "collection": [],
+  "found": 7,
+  "sort": "added",
+  "filters": [],
+  "pages": 1,
+  "list": [
+   {
+    "master_id": 877474,
+    "total_exp": 53,
+    "global_players": 113,
+    "global_complete": 90,
+    "total_awards": 18,
+    "total_points": 2000,
+    "title": "Gridz Keeper",
+    "environment_slug": "xbox",
+    "platforms": [
+     {
+      "termTaxonomyId": 99489,
+      "termId": 105626,
+      "name": "Xbox Series",
+      "slug": "xbox-series"
+     },
+     {
+      "termTaxonomyId": 43,
+      "termId": 43,
+      "name": "Xbox One",
+      "slug": "xbox-one"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/gridz-keeper-xbox/achievements/",
+    "images": {
+     "s": "https://m.exophase.com/xbox/games/s/57g8b7e.png?00edec444d4bf7e8c2d32be0aad6212d",
+     "m": "https://m.exophase.com/xbox/games/m/57g8b7e.png?00edec444d4bf7e8c2d32be0aad6212d",
+     "l": "https://m.exophase.com/xbox/games/l/57g8b7e.png?00edec444d4bf7e8c2d32be0aad6212d"
+    }
+   },
+   {
+    "master_id": 533019,
+    "total_exp": 0,
+    "global_players": 7,
+    "global_complete": 0,
+    "total_awards": 0,
+    "total_points": 0,
+    "title": "Grid Mania",
+    "environment_slug": "nintendo",
+    "platforms": [
+     {
+      "termTaxonomyId": 127967,
+      "termId": 129296,
+      "name": "Switch",
+      "slug": "switch"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/grid-mania-nintendo/",
+    "images": {
+     "s": "https://m.exophase.com/nintendo/games/s/131debg.png?b4716f1f42aceaca62b2a01b5d27d642",
+     "m": "https://m.exophase.com/nintendo/games/m/131debg.png?b4716f1f42aceaca62b2a01b5d27d642",
+     "l": "https://m.exophase.com/nintendo/games/l/131debg.png?b4716f1f42aceaca62b2a01b5d27d642"
+    }
+   },
+   {
+    "master_id": 488150,
+    "total_exp": 67764,
+    "global_players": 1131,
+    "global_complete": 0,
+    "total_awards": 90,
+    "total_points": 1800,
+    "title": "GRID Legends",
+    "environment_slug": "origin",
+    "platforms": [
+     {
+      "termTaxonomyId": 4,
+      "termId": 4,
+      "name": "Electronic Arts",
+      "slug": "origin"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/grid-legends-deluxe-edition-origin/achievements/",
+    "images": {
+     "s": "https://m.exophase.com/origin/games/s/8j0j5e1.png?a8f76bb8978aadff78980de4428fa890",
+     "m": "https://m.exophase.com/origin/games/m/8j0j5e1.png?a8f76bb8978aadff78980de4428fa890",
+     "l": "https://m.exophase.com/origin/games/l/8j0j5e1.png?a8f76bb8978aadff78980de4428fa890"
+    }
+   },
+   {
+    "master_id": 331327,
+    "total_exp": 8402,
+    "global_players": 10106,
+    "global_complete": 462,
+    "total_awards": 39,
+    "total_points": 1710,
+    "title": "GRID",
+    "environment_slug": "psn",
+    "platforms": [
+     {
+      "termTaxonomyId": 8,
+      "termId": 8,
+      "name": "PS4",
+      "slug": "ps4"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/grid-psn/trophies/",
+    "images": {
+     "s": "https://m.exophase.com/psn/games/s/61ejb8.png?a604e9e3ac99269a9a5e566402f36a6d",
+     "m": "https://m.exophase.com/psn/games/m/61ejb8.png?a604e9e3ac99269a9a5e566402f36a6d",
+     "l": "https://m.exophase.com/psn/games/l/61ejb8.png?a604e9e3ac99269a9a5e566402f36a6d"
+    }
+   },
+   {
+    "master_id": 4961,
+    "total_exp": 15766,
+    "global_players": 47290,
+    "global_complete": 1120,
+    "total_awards": 61,
+    "total_points": 1590,
+    "title": "GRID 2",
+    "environment_slug": "psn",
+    "platforms": [
+     {
+      "termTaxonomyId": 7,
+      "termId": 7,
+      "name": "PS3",
+      "slug": "ps3"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/grid-2-ps3/trophies/",
+    "images": {
+     "s": "https://m.exophase.com/psn/games/s/573g4.png?fb5174dd2206c069ea30ee679f404668",
+     "m": "https://m.exophase.com/psn/games/m/573g4.png?fb5174dd2206c069ea30ee679f404668",
+     "l": "https://m.exophase.com/psn/games/l/573g4.png?fb5174dd2206c069ea30ee679f404668"
+    }
+   },
+   {
+    "master_id": 1625,
+    "total_exp": 17653,
+    "global_players": 32782,
+    "global_complete": 666,
+    "total_awards": 22,
+    "total_points": 300,
+    "title": "Defense Grid",
+    "environment_slug": "xbox",
+    "platforms": [
+     {
+      "termTaxonomyId": 41,
+      "termId": 41,
+      "name": "Xbox 360",
+      "slug": "xbox-360"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/defense-grid-xbox-360/achievements/",
+    "images": {
+     "s": "https://m.exophase.com/xbox/games/s/2e74d.png?992cc9e68f6ef6b0508e5c93c6eb6161",
+     "m": "https://m.exophase.com/xbox/games/m/2e74d.png?992cc9e68f6ef6b0508e5c93c6eb6161",
+     "l": "https://m.exophase.com/xbox/games/l/2e74d.png?992cc9e68f6ef6b0508e5c93c6eb6161"
+    }
+   },
+   {
+    "master_id": 1422,
+    "total_exp": 16916,
+    "global_players": 45496,
+    "global_complete": 613,
+    "total_awards": 54,
+    "total_points": 1100,
+    "title": "GRID",
+    "environment_slug": "xbox",
+    "platforms": [
+     {
+      "termTaxonomyId": 41,
+      "termId": 41,
+      "name": "Xbox 360",
+      "slug": "xbox-360"
+     }
+    ],
+    "regions": null,
+    "endpoint_awards": "https://www.exophase.com/game/grid-xbox-360/achievements/",
+    "images": {
+     "s": "https://m.exophase.com/xbox/games/s/954bb.png?4eede2fc2be4be6a85fe52a10145bdaf",
+     "m": "https://m.exophase.com/xbox/games/m/954bb.png?4eede2fc2be4be6a85fe52a10145bdaf",
+     "l": "https://m.exophase.com/xbox/games/l/954bb.png?4eede2fc2be4be6a85fe52a10145bdaf"
+    }
+   }
+  ],
+  "paging": {
+   "current": 1,
+   "next": 1,
+   "last": 1,
+   "total": 219
+  }
+ }
+}

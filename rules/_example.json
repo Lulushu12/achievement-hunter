@@ -1,0 +1,53 @@
+{
+  "format": "achievement-hunter/rules@1",
+  "gameId": "grid",
+  "setId": "grid:xbox360",
+  "_help": "Example only (files starting with _ are never loaded). Copy to <gameId>.json, point setId/achievement at a list the game actually has, and use 'Test rules' in the app to check each condition.",
+  "vars": {
+    "docs": "{prefix}/drive_c/users/{user}/Documents",
+    "save": "{docs}/Codemasters/GRID/savegame"
+  },
+  "watch": ["{save}/**"],
+  "rules": [
+    {
+      "achievement": "first-podium",
+      "name": "Any personal-best grade recorded (GRID writes one PBgrade_* folder per event)",
+      "when": { "fileExists": "{save}/PBgrade_*" }
+    },
+    {
+      "achievement": "ten-events",
+      "name": "Personal bests in at least 10 events",
+      "when": { "fileExists": { "file": "{save}/PBgrade_*", "min": 10 } }
+    },
+    {
+      "achievement": "dedicated",
+      "name": "Play for 10 hours and own a save",
+      "when": { "all": [ { "playtime": { "minutes": 600 } }, { "fileExists": "{save}/Autosave0" } ] }
+    },
+    {
+      "achievement": "json-example",
+      "name": "JSON value check (RFC 6901 pointer)",
+      "when": { "json": { "file": "{docs}/FIFA 22/filesystemcache/atlPlayTimeJson/playtime_*.json", "pointer": "/m_c_off_cw", "op": ">=", "value": 100 } }
+    },
+    {
+      "achievement": "ini-example",
+      "name": "INI value check",
+      "when": { "ini": { "file": "{docs}/FIFA 22/fifasetup.ini", "key": "RENDERINGQUALITY", "op": ">=", "value": 3 } }
+    },
+    {
+      "achievement": "bytes-example",
+      "name": "Binary save: little-endian u32 at offset 0x10",
+      "when": { "bytes": { "file": "{save}/Autosave0/GTEHXOSJZ", "offset": "0x10", "type": "u32le", "op": ">", "value": 0 } }
+    },
+    {
+      "achievement": "log-example",
+      "name": "A log line appears (only lines written after watching began count)",
+      "when": { "logLine": { "file": "{install}/*.log", "pattern": "(?i)championship (won|complete)" } }
+    },
+    {
+      "achievement": "disabled-example",
+      "name": "null disables a rule",
+      "when": null
+    }
+  ]
+}

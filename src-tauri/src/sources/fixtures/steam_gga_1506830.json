@@ -1,0 +1,81 @@
+{
+ "response": {
+  "achievements": [
+   {
+    "internal_name": "Achievement_GOSCC_1",
+    "localized_name": "Volta's best",
+    "localized_desc": "Reach 90 OVR with your Avatar in VOLTA FOOTBALL",
+    "icon": "2427839f267f18f934c4a68bdf88e1b7dde3d207.jpg",
+    "icon_gray": "4af6f57a45343d97093673bdd4f3150597a8f558.jpg",
+    "hidden": false,
+    "player_percent_unlocked": "1.6",
+    "internal_key": 9728,
+    "min_progress_int": 0,
+    "max_progress_int": 1,
+    "groupid": 0,
+    "archived": false,
+    "progress_type": 1
+   },
+   {
+    "internal_name": "Achievement_GOSCC_2",
+    "localized_name": "Teamwork works",
+    "localized_desc": "Win a VOLTA SQUADS match with 3 friends",
+    "icon": "c761db0c2a292a248fe7cccecd62caf336351f11.jpg",
+    "icon_gray": "478fa5e13dd9f1d70267ce78ac954658bad0c4fc.jpg",
+    "hidden": false,
+    "player_percent_unlocked": "7.5",
+    "internal_key": 9729,
+    "min_progress_int": 0,
+    "max_progress_int": 1,
+    "groupid": 0,
+    "archived": false,
+    "progress_type": 1
+   },
+   {
+    "internal_name": "Achievement_GOSCC_3",
+    "localized_name": "Fresh Fit",
+    "localized_desc": "Change an item in the \"Outfits\" tab",
+    "icon": "1c20ef281a6e6dfb31967965551d530f3074e9d2.jpg",
+    "icon_gray": "10d47d2261687e741482792cbff10b1249f317c6.jpg",
+    "hidden": false,
+    "player_percent_unlocked": "16.6",
+    "internal_key": 9730,
+    "min_progress_int": 0,
+    "max_progress_int": 1,
+    "groupid": 0,
+    "archived": false,
+    "progress_type": 1
+   },
+   {
+    "internal_name": "Achievement_GOSCC_4",
+    "localized_name": "Full wardrobe",
+    "localized_desc": "Unlock 50 different vanity items",
+    "icon": "bffc7000e74faf96909032b4d022540341f8ef61.jpg",
+    "icon_gray": "c5437621fc2e0b1d66ddca84ec06b82ec1069dc7.jpg",
+    "hidden": false,
+    "player_percent_unlocked": "0.6",
+    "internal_key": 9731,
+    "min_progress_int": 0,
+    "max_progress_int": 1,
+    "groupid": 0,
+    "archived": false,
+    "progress_type": 1
+   }
+  ],
+  "schema_version": 6,
+  "groups": [
+   {
+    "groupid": 0,
+    "localized_name": "",
+    "dlcappid": 0,
+    "archived": false,
+    "developeronly": false,
+    "order": 0,
+    "ispublic": true,
+    "total_achievements": 37,
+    "completion_achievements": 37
+   }
+  ],
+  "schema_hash": 1062062761
+ }
+}

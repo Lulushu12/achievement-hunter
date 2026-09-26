@@ -1,0 +1,30 @@
+{
+ "achievementpercentages": {
+  "achievements": [
+   {
+    "name": "Achievement_GOSCC_7",
+    "percent": "38.9"
+   },
+   {
+    "name": "Achievement_GOSCC_29",
+    "percent": "16.6"
+   },
+   {
+    "name": "Achievement_GOSCC_3",
+    "percent": "16.6"
+   },
+   {
+    "name": "Achievement_GOSCC_36",
+    "percent": "15.3"
+   },
+   {
+    "name": "Achievement_GOSCC_14",
+    "percent": "15.3"
+   },
+   {
+    "name": "Achievement_GOSCC_4",
+    "percent": "0.6"
+   }
+  ]
+ }
+}

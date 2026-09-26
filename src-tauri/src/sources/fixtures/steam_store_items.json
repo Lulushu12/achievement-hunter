@@ -1,0 +1,132 @@
+{
+  "response": {
+    "store_items": [
+      {
+        "item_type": 0,
+        "id": 3472040,
+        "success": 1,
+        "visible": true,
+        "name": "NBA 2K26",
+        "store_url_path": "app/3472040/NBA_2K26",
+        "store_url_slug": "NBA_2K26",
+        "appid": 3472040,
+        "type": 0,
+        "categories": {
+          "supported_player_categoryids": [
+            2,
+            1,
+            49,
+            36,
+            37,
+            9,
+            38,
+            39,
+            24
+          ],
+          "feature_categoryids": [
+            22,
+            35,
+            67,
+            68,
+            69,
+            70,
+            75,
+            78,
+            23,
+            44,
+            62
+          ],
+          "controller_categoryids": [
+            55,
+            56,
+            57,
+            58,
+            60,
+            18
+          ]
+        },
+        "assets": {
+          "asset_url_format": "steam/apps/3472040/${FILENAME}?t=1786115051",
+          "main_capsule": "bace82661baaabf220d90aae8c3e1b5de15b591e/capsule_616x353.jpg",
+          "main_capsule_2x": "bace82661baaabf220d90aae8c3e1b5de15b591e/capsule_616x353_2x.jpg",
+          "small_capsule": "356867a38f3bfef003b091766c4eebcf1f994df6/capsule_231x87.jpg",
+          "small_capsule_2x": "356867a38f3bfef003b091766c4eebcf1f994df6/capsule_231x87_2x.jpg",
+          "header": "f7e126add75c3b09779b44cd349be93d31b0a80b/header.jpg",
+          "header_2x": "f7e126add75c3b09779b44cd349be93d31b0a80b/header_2x.jpg",
+          "page_background": "b353b0c4ffb4d1706fbf469cec79632c0fef8035/page_bg_v6.jpg",
+          "hero_capsule": "0e9b66b404e9071551081f50ec900720f60ac4e0/hero_capsule.jpg",
+          "hero_capsule_2x": "0e9b66b404e9071551081f50ec900720f60ac4e0/hero_capsule_2x.jpg",
+          "library_capsule": "bebd889b3d90330de84453f42c4dfd525a9ea06f/library_600x900.jpg",
+          "library_capsule_2x": "bebd889b3d90330de84453f42c4dfd525a9ea06f/library_600x900_2x.jpg",
+          "library_hero": "70b51b8393d7c948891d09471b2ce6e68b7b374e/library_hero.jpg",
+          "library_hero_2x": "70b51b8393d7c948891d09471b2ce6e68b7b374e/library_hero_2x.jpg",
+          "community_icon": "78919a2d089bd18bd0dc9ee2525256f9723b047c",
+          "page_background_path": "app/3472040?t=1786115051",
+          "raw_page_background": "b353b0c4ffb4d1706fbf469cec79632c0fef8035/page_bg_raw.jpg",
+          "last_modified": 1786115051
+        },
+        "best_purchase_option": {
+          "packageid": 1226530,
+          "purchase_option_name": "NBA 2K26",
+          "final_price_in_cents": "6999",
+          "formatted_final_price": "$69.99",
+          "user_can_purchase_as_gift": true,
+          "hide_discount_pct_for_compliance": false,
+          "included_game_count": 1,
+          "must_purchase_as_set": false,
+          "package_group": "default",
+          "price_cannot_be_displayed_as_discount": false
+        }
+      },
+      {
+        "item_type": 0,
+        "id": 570,
+        "success": 1,
+        "visible": true,
+        "name": "Dota 2",
+        "store_url_path": "app/570/Dota_2",
+        "store_url_slug": "Dota_2",
+        "appid": 570,
+        "type": 0,
+        "is_free": true,
+        "content_descriptorids": [
+          5
+        ],
+        "categories": {
+          "supported_player_categoryids": [
+            1,
+            9
+          ],
+          "feature_categoryids": [
+            29,
+            30,
+            40,
+            35,
+            66,
+            67,
+            68,
+            8,
+            63
+          ]
+        },
+        "assets": {
+          "asset_url_format": "steam/apps/570/${FILENAME}?t=1769535998",
+          "main_capsule": "capsule_616x353.jpg",
+          "small_capsule": "capsule_231x87.jpg",
+          "header": "header.jpg",
+          "header_2x": "header_2x.jpg",
+          "page_background": "page_bg_generated_v6b.jpg",
+          "hero_capsule": "hero_capsule.jpg",
+          "library_capsule": "6843027380c3bfd0952449fd9174f492ef2e7b40/library_capsule.jpg",
+          "library_capsule_2x": "6843027380c3bfd0952449fd9174f492ef2e7b40/library_capsule_2x.jpg",
+          "library_hero": "06918d1009cc79ffdee853f1ef789cddf8014226/library_hero.jpg",
+          "library_hero_2x": "06918d1009cc79ffdee853f1ef789cddf8014226/library_hero_2x.jpg",
+          "community_icon": "48eb825bb93787945065b460bdc109e395384ebf",
+          "page_background_path": "app/570?t=1769535998",
+          "raw_page_background": "page_bg_raw.jpg",
+          "last_modified": 1769535998
+        }
+      }
+    ]
+  }
+}

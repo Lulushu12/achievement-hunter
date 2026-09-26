@@ -1,0 +1,23 @@
+{
+  "format": "achievement-hunter/pack@1",
+  "game": {
+    "id": "halo_2",
+    "name": "Halo 2",
+    "exeNames": ["halo2.exe"]
+  },
+  "sets": [
+    {
+      "key": "custom",
+      "name": "Custom",
+      "platform": "custom",
+      "achievements": [
+        { "id": "cairo_station", "name": "Cairo Station", "description": "Complete Cairo Station on any difficulty" },
+        { "id": "outskirts", "name": "Outskirts", "description": "Complete Outskirts on any difficulty" },
+        { "id": "metropolis", "name": "Metropolis", "description": "Complete Metropolis on any difficulty" },
+        { "id": "the_arbiter", "name": "The Arbiter", "description": "Complete The Arbiter on any difficulty" },
+        { "id": "legendary_complete", "name": "Legend", "description": "Complete the game on Legendary difficulty", "points": 50 },
+        { "id": "scarab_slayer", "name": "Scarab Slayer", "description": "Destroy a Scarab", "hidden": true }
+      ]
+    }
+  ]
+}
