@@ -7,6 +7,7 @@ pub mod rules;
 pub mod runners;
 pub mod steam_client;
 pub mod steam_emu;
+pub mod xenia;
 
 use crate::db::{self, now_iso, Db};
 use crate::library::{self, events};
@@ -123,6 +124,7 @@ pub fn detectors() -> Vec<Box<dyn Detector>> {
         Box::new(steam_client::SteamClient::default()),
         Box::new(steam_emu::SteamEmu::default()),
         Box::new(ea_emu::EaEmu::default()),
+        Box::new(xenia::Xenia::default()),
         Box::new(rules::Rules::default()),
     ]
 }

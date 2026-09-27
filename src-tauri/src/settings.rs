@@ -230,6 +230,8 @@ pub struct Detection {
     pub steam_emu: bool,
     /// Watch EA/Origin offline emulator achievement records (LSX emu XML) in all prefixes.
     pub ea_emu: bool,
+    /// Read achievements from Xenia Canary profiles (Xbox 360).
+    pub xenia: bool,
     /// Evaluate per-game rule files.
     pub rules: bool,
     /// Watch running processes to know what's being played (playtime, rule triggers).
@@ -256,6 +258,7 @@ impl Default for Detection {
             steam_client: true,
             steam_emu: true,
             ea_emu: true,
+            xenia: true,
             rules: true,
             process_watch: true,
             process_poll_secs: 5,

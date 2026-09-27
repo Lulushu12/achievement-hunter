@@ -356,6 +356,7 @@ export interface Settings {
     steamClient: boolean;
     steamEmu: boolean;
     eaEmu: boolean;
+    xenia: boolean;
     rules: boolean;
     processWatch: boolean;
     processPollSecs: number;

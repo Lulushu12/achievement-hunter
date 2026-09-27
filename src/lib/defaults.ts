@@ -81,6 +81,7 @@ export const DEFAULT_SETTINGS: Settings = {
     steamClient: true,
     steamEmu: true,
     eaEmu: true,
+    xenia: true,
     rules: true,
     processWatch: true,
     processPollSecs: 5,

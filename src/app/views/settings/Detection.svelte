@@ -114,6 +114,9 @@
   <SettingRow label="EA offline emulator records" hint="Watch the achievement records EA/Origin offline emulators write when a game grants an achievement (e.g. FIFA) in all known prefixes.">
     <Toggle bind:checked={d.eaEmu} label="EA offline emulator records" />
   </SettingRow>
+  <SettingRow label="Xenia Canary (Xbox 360)" hint="Read achievement lists and unlocks from Xenia Canary profiles. Sign in to a profile in Xenia, or unlocks aren't saved.">
+    <Toggle bind:checked={d.xenia} label="Xenia Canary (Xbox 360)" />
+  </SettingRow>
   <SettingRow label="Detection rules" hint="Evaluate per-game rule files (save files, logs, registry…). Edit them on each game's page.">
     <Toggle bind:checked={d.rules} label="Detection rules" />
   </SettingRow>

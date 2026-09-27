@@ -286,6 +286,94 @@ pub async fn refresh_set(app: &AppHandle, sid: &str) -> Result<()> {
     Ok(())
 }
 
+fn norm_name(s: &str) -> String {
+    s.chars().filter(|c| c.is_alphanumeric()).flat_map(char::to_lowercase).collect()
+}
+
+/// Store a complete list read from a local emulator/profile file (authoritative and offline).
+/// Reuses the game already tied to (source, source_ref), else a game with the same name, else
+/// creates one. Rewrites the list only when its content changed. Returns the set id.
+pub fn upsert_local_set(
+    app: &AppHandle,
+    game_name: &str,
+    runner: &str,
+    platform: &str,
+    source: &str,
+    source_ref: &str,
+    set_name: &str,
+    achievements: &[FetchedAchievement],
+) -> Result<String> {
+    let fingerprint = {
+        use std::hash::{Hash, Hasher};
+        let mut h = std::collections::hash_map::DefaultHasher::new();
+        for a in achievements {
+            (&a.id, &a.name, &a.description, &a.icon_url, a.points, a.hidden).hash(&mut h);
+        }
+        format!("{:x}", h.finish())
+    };
+    let kv_key = format!("localset:{source}:{source_ref}");
+    let (sid, created, changed) = db(app).with_tx(|c| {
+        let existing = c
+            .query_row(
+                "SELECT id, game_id FROM achievement_sets WHERE source = ?1 AND source_ref = ?2",
+                rusqlite::params![source, source_ref],
+                |r| Ok((r.get::<_, String>(0)?, r.get::<_, String>(1)?)),
+            )
+            .ok();
+        let (gid, created) = match existing {
+            Some((_, g)) => (g, false),
+            None => {
+                let want = norm_name(game_name);
+                let by_name = db::all_games(c)?.into_iter().find(|g| norm_name(&g.name) == want);
+                match by_name {
+                    Some(g) => (g.id, false),
+                    None => {
+                        let id = db::unique_game_id(c, game_name)?;
+                        db::insert_game(
+                            c,
+                            &Game { id: id.clone(), name: game_name.into(), runner: Some(runner.into()), ..Default::default() },
+                        )?;
+                        (id, true)
+                    }
+                }
+            }
+        };
+        let set_key = source.to_string();
+        let sid = set_id(&gid, &set_key);
+        let changed = db::kv_get(c, &kv_key)?.as_deref() != Some(fingerprint.as_str())
+            || db::get_set(c, &sid)?.is_none();
+        if changed {
+            db::upsert_set(
+                c,
+                &AchievementSet {
+                    id: sid.clone(),
+                    game_id: gid.clone(),
+                    set_key,
+                    name: set_name.into(),
+                    platform: platform.into(),
+                    source: source.into(),
+                    source_ref: Some(source_ref.into()),
+                    fetched_at: Some(now_iso()),
+                    is_primary: false,
+                },
+            )?;
+            db::replace_fetched_achievements(c, &sid, achievements)?;
+            db::kv_set(c, &kv_key, &fingerprint)?;
+        }
+        Ok((sid, created, changed))
+    })?;
+    if created {
+        log(app, "info", "library", format!("Added {game_name} ({runner}) with {} achievements", achievements.len()));
+        let app2 = app.clone();
+        let gid = sid.split(':').next().unwrap_or_default().to_string();
+        tauri::async_runtime::spawn(async move { enrich_game(&app2, &gid, false).await });
+    }
+    if changed {
+        library_changed(app);
+    }
+    Ok(sid)
+}
+
 pub fn create_user_set(app: &AppHandle, game_id: &str, name: &str, platform: &str) -> Result<String> {
     let key = format!("custom_{}", db::slug(name));
     let sid = set_id(game_id, &key);
