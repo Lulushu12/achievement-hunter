@@ -10,6 +10,8 @@
   wrapGAppsHook3,
   glib-networking,
   openssl,
+  aws-lc,
+  sqlite,
   webkitgtk_4_1,
   gtk3,
   libsoup_3,
@@ -76,6 +78,9 @@ rustPlatform.buildRustPackage (finalAttrs: {
   buildInputs = [
     glib-networking
     openssl
+    # newer nixpkgs makes aws-lc-sys (rustls crypto) and libsqlite3-sys link system libraries
+    aws-lc
+    sqlite
     webkitgtk_4_1
     gtk3
     libsoup_3
