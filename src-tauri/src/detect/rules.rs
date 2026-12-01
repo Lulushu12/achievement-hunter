@@ -1397,7 +1397,7 @@ mod tests {
         let game = Game {
             id: "grid".into(),
             prefix_path: Some(runners::path_str(&home.join(".wine"))),
-            install_path: Some(runners::path_str(&home.join("Downloads/Race Driver - GRID"))),
+            install_path: Some(runners::path_str(&home.join("Games/Race Driver - GRID"))),
             ..Default::default()
         };
         let mut e = env(resolve_vars(&Settings::default(), &game, &f));
